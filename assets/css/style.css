@@ -1,0 +1,1547 @@
+/*
+ * Add your custom CSS here.
+ * This file is automatically loaded on the frontend.
+ */
+
+.archworld-note-widget {
+	padding: 16px;
+	border: 1px solid #e5e7eb;
+	border-radius: 12px;
+	background: #ffffff;
+}
+
+.archworld-note-title {
+	margin: 0 0 8px;
+	font-size: 20px;
+	line-height: 1.3;
+}
+
+.archworld-note-description {
+	margin: 0;
+	color: #4b5563;
+}
+
+/* our clients slider */
+
+.our-clients-section .swiper-slide-image {
+	object-fit: contain !important;
+	max-height: 80px !important;
+}
+
+/* ===========================
+   Header
+=========================== */
+
+#masthead {
+	position: absolute !important;
+	left: 0 !important;
+	right: 0 !important;
+}
+
+#masthead .ast-below-header-bar {
+	background-color: transparent !important;
+	border-bottom: none !important;
+}
+
+#masthead .ast-primary-header-bar {
+	background-color: transparent !important;
+}
+
+/* ===========================
+   Projects Slider
+=========================== */
+
+.archworld-projects-slider {
+	position: relative;
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.archworld-projects-slider * {
+	box-sizing: border-box;
+}
+
+.archworld-projects-slider .archworld-slider-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-bottom: 18px;
+	gap: 12px;
+}
+
+.archworld-projects-slider .archworld-slider-title {
+	margin: 0;
+	font-size: 28px;
+	color: #1f2a44;
+	line-height: 1.3;
+}
+
+.archworld-projects-slider .archworld-slider-nav {
+	display: flex;
+	gap: 8px;
+}
+
+.archworld-projects-slider .archworld-slider-btn {
+	width: 40px;
+	height: 40px;
+	border: 0;
+	border-radius: 999px;
+	background: #c4a35a;
+	color: #fff;
+	font-size: 18px;
+	cursor: pointer;
+	transition: opacity 0.2s ease, transform 0.2s ease;
+	line-height: 1;
+	padding: 0;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.archworld-projects-slider .archworld-slider-btn:hover {
+	transform: scale(1.05);
+}
+
+.archworld-projects-slider .archworld-slider-btn[disabled] {
+	opacity: 1;
+	cursor: pointer;
+}
+
+.archworld-projects-slider .archworld-slider-viewport {
+	overflow: hidden;
+	width: 100%;
+}
+
+.archworld-projects-slider .archworld-slider-track {
+	display: flex;
+	flex-wrap: nowrap;
+	gap: 18px;
+	transition: transform 0.55s ease;
+	will-change: transform;
+}
+
+.archworld-projects-slider .archworld-project-card {
+	flex: 0 0 calc((100% - 36px) / 3);
+	max-width: calc((100% - 36px) / 3);
+	min-height: 380px;
+	position: relative;
+	border-radius: 14px;
+	overflow: hidden;
+	background-color: #1f2a44;
+}
+
+.archworld-projects-slider .archworld-project-card-link {
+	display: block;
+	width: 100%;
+	height: 100%;
+	min-height: 380px;
+	position: relative;
+	color: inherit;
+	text-decoration: none;
+}
+
+.archworld-projects-slider .archworld-project-card-bg {
+	position: absolute;
+	inset: 0;
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-color: #d1d5db;
+	transform: scale(1);
+	transition: transform 0.6s ease;
+	z-index: 0;
+}
+
+.archworld-projects-slider .archworld-project-card-overlay {
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(180deg,
+			rgba(15, 23, 42, 0.05) 30%,
+			rgba(15, 23, 42, 0.85) 100%);
+	z-index: 1;
+}
+
+.archworld-projects-slider .archworld-project-card-content {
+	position: absolute;
+	inset: auto 0 0 0;
+	padding: 22px;
+	color: #fff;
+	z-index: 2;
+}
+
+.archworld-projects-slider .archworld-project-card-title {
+	margin: 0 0 8px;
+	font-size: 22px;
+	line-height: 1.3;
+	color: #fff;
+}
+
+.archworld-projects-slider .archworld-project-card-description {
+	margin: 0;
+	font-size: 14px;
+	line-height: 1.7;
+	color: rgba(255, 255, 255, 0.92);
+}
+
+.archworld-projects-slider .archworld-project-card:hover .archworld-project-card-bg {
+	transform: scale(1.06);
+}
+
+@media (max-width: 1023px) {
+	.archworld-projects-slider .archworld-project-card {
+		flex: 0 0 calc((100% - 18px) / 2);
+		max-width: calc((100% - 18px) / 2);
+		min-height: 340px;
+	}
+
+	.archworld-projects-slider .archworld-project-card-link {
+		min-height: 340px;
+	}
+}
+
+@media (max-width: 767px) {
+	.archworld-projects-slider .archworld-slider-title {
+		font-size: 22px;
+	}
+
+	.archworld-projects-slider .archworld-project-card {
+		flex: 0 0 100%;
+		max-width: 100%;
+		min-height: 320px;
+	}
+
+	.archworld-projects-slider .archworld-project-card-link {
+		min-height: 320px;
+	}
+}
+
+/* ===========================
+   Projects Grid + AJAX Pagination
+=========================== */
+
+.archworld-projects-grid {
+	position: relative;
+}
+
+.archworld-projects-grid-items {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 0;
+}
+
+.archworld-grid-card {
+	position: relative;
+	min-height: 350px;
+	overflow: hidden;
+}
+
+.archworld-grid-card-link {
+	display: block;
+	min-height: 350px;
+	position: relative;
+	color: inherit;
+	text-decoration: none;
+	overflow: hidden;
+}
+
+.archworld-grid-card-bg {
+	position: absolute;
+	inset: 0;
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-color: #d1d5db;
+	transform: scale(1);
+	transition: transform 0.5s ease;
+}
+
+.archworld-grid-card-overlay {
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(180deg, rgba(15, 23, 42, 0.1) 20%, rgba(15, 23, 42, 0.7) 100%);
+}
+
+.archworld-grid-card-content {
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	padding: 18px;
+	color: #fff;
+	text-align: center;
+	z-index: 2;
+}
+
+.archworld-grid-card-title {
+	margin: 0 0 4px;
+	font-size: 24px;
+	line-height: 1.2;
+	color: #fff;
+}
+
+.archworld-grid-card-description {
+	margin: 0;
+	font-size: 13px;
+	color: rgba(255, 255, 255, 0.9);
+}
+
+.archworld-grid-card:hover .archworld-grid-card-bg {
+	transform: scale(1.06);
+}
+
+.archworld-projects-grid-pagination {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	justify-content: center;
+	margin-top: 20px;
+}
+
+.archworld-grid-page-btn {
+	border: 1px solid #d1d5db;
+	background: #fff;
+	color: #1f2a44;
+	min-width: 36px;
+	height: 36px;
+	padding: 0 10px;
+	border-radius: 6px;
+	cursor: pointer;
+}
+
+.archworld-grid-page-btn.is-active {
+	background: #c4a35a;
+	border-color: #c4a35a;
+	color: #fff;
+}
+
+.archworld-projects-grid.is-loading {
+	opacity: 0.7;
+	pointer-events: none;
+}
+
+@media (max-width: 1023px) {
+	.archworld-projects-grid-items {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 767px) {
+	.archworld-projects-grid-items {
+		grid-template-columns: repeat(1, minmax(0, 1fr));
+	}
+}
+
+/* ===========================
+   Single Project Page
+=========================== */
+
+body.single-arch_projects .entry-header,
+body.single-arch_projects .post .entry-title,
+body.single-arch_projects .site-main>article>.entry-header,
+body.single-arch_projects .ast-archive-description,
+body.single-arch_projects .post-thumb-img-content,
+body.single-arch_projects .ast-single-post-featured-section {
+	display: none !important;
+}
+
+body.single-arch_projects #content,
+body.single-arch_projects #content>.ast-container,
+body.single-arch_projects #content .ast-container,
+body.single-arch_projects #content #primary,
+body.single-arch_projects #content .content-area,
+body.single-arch_projects #content .site-main,
+body.single-arch_projects #content .ast-row,
+body.single-arch_projects #content .ast-no-sidebar #primary,
+body.single-arch_projects #content article.arch_projects,
+body.single-arch_projects #content article.ast-article-single,
+body.single-arch_projects #content .ast-post-format-,
+body.single-arch_projects #content .single-layout-1,
+body.single-arch_projects #content .entry-content {
+	max-width: 100% !important;
+	width: 100% !important;
+	padding: 0 !important;
+	margin: 0 !important;
+	border: 0 !important;
+	background: transparent !important;
+	float: none !important;
+}
+
+body.single-arch_projects #content .site-main {
+	min-height: calc(100vh - 80px);
+	display: flex;
+	flex-direction: column;
+}
+
+body.single-arch_projects #content .archworld-project-single {
+	flex: 1 0 auto;
+	display: block;
+	width: 100%;
+}
+
+body.single-arch_projects .post-navigation {
+	max-width: 1160px;
+	margin: 0 auto !important;
+	padding: 24px 20px !important;
+}
+
+body.single-arch_projects .entry-content>p,
+body.single-arch_projects .archworld-project-single>p,
+body.single-arch_projects .archworld-project-hero>p,
+body.single-arch_projects .archworld-project-hero-inner>p,
+body.single-arch_projects .archworld-project-body>p {
+	display: none !important;
+}
+
+body.single-arch_projects .archworld-project-content>p:empty,
+body.single-arch_projects .archworld-project-content br+br {
+	display: none !important;
+}
+
+.archworld-project-hero {
+	position: relative;
+	min-height: 600px;
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	display: flex;
+	align-items: flex-end;
+	justify-content: center;
+	width: 100vw;
+	margin-left: calc(50% - 50vw) !important;
+	margin-right: calc(50% - 50vw) !important;
+	margin-top: 0 !important;
+}
+
+.archworld-project-hero-overlay {
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(180deg, rgba(17, 55, 94, 0.45) 0%, rgba(12, 38, 66, 0.72) 100%);
+}
+
+.archworld-project-hero-inner {
+	position: relative;
+	z-index: 2;
+	width: 100%;
+	max-width: 1160px;
+	padding: 140px 20px 70px;
+	text-align: center;
+}
+
+.archworld-project-hero-title {
+	margin: 0;
+	color: #fff;
+	font-size: clamp(34px, 5vw, 56px);
+	line-height: 1.2;
+	font-weight: 700;
+}
+
+.archworld-project-body {
+	padding: 56px 20px 80px;
+}
+
+.archworld-project-content {
+	max-width: 920px;
+	margin: 0 auto;
+	font-size: 18px;
+	line-height: 1.9;
+	color: #1f2a44;
+}
+
+.archworld-project-content h2,
+.archworld-project-content h3,
+.archworld-project-content h4 {
+	color: #1f2a44;
+	margin-top: 28px;
+	margin-bottom: 12px;
+}
+
+.archworld-project-content p {
+	margin: 0 0 16px;
+}
+
+@media (max-width: 1024px) {
+	.archworld-project-hero {
+		min-height: 360px;
+		background-attachment: scroll;
+	}
+
+	.archworld-project-hero-inner {
+		padding-top: 110px;
+		padding-bottom: 52px;
+	}
+}
+
+@media (max-width: 767px) {
+	.archworld-project-hero {
+		min-height: 300px;
+	}
+
+	.archworld-project-body {
+		padding-top: 40px;
+		padding-bottom: 56px;
+	}
+
+	.archworld-project-content {
+		font-size: 16px;
+		line-height: 1.8;
+	}
+}
+
+/* ===========================
+   Project Galleries (single)
+=========================== */
+
+.archworld-project-galleries {
+	max-width: 1160px;
+	margin: 0 auto;
+	padding: 0 20px;
+	display: flex;
+	flex-direction: column;
+	gap: 64px;
+}
+
+.archworld-project-content+.archworld-project-galleries,
+.archworld-project-body>.archworld-project-galleries:not(:first-child) {
+	margin-top: 56px;
+}
+
+.archworld-project-gallery-head {
+	display: flex;
+	align-items: center;
+	gap: 18px;
+	margin-bottom: 26px;
+}
+
+.archworld-project-gallery-title {
+	margin: 0;
+	font-size: clamp(22px, 2.4vw, 30px);
+	color: #1f2a44;
+	font-weight: 700;
+	line-height: 1.2;
+	white-space: nowrap;
+}
+
+.archworld-project-gallery-divider {
+	flex: 1 1 auto;
+	height: 1px;
+	background: linear-gradient(to right,
+			rgba(196, 163, 90, 0.7) 0%,
+			rgba(196, 163, 90, 0) 100%);
+}
+
+[dir="rtl"] .archworld-project-gallery-divider,
+body.rtl .archworld-project-gallery-divider {
+	background: linear-gradient(to left,
+			rgba(196, 163, 90, 0.7) 0%,
+			rgba(196, 163, 90, 0) 100%);
+}
+
+/* Image gallery slider (thumbnails + main stage) */
+
+.archworld-project-gallery-slider {
+	position: relative;
+	width: 100%;
+}
+
+.archworld-project-gallery-thumbs {
+	display: flex;
+	flex-wrap: nowrap;
+	gap: 12px;
+	margin-bottom: 18px;
+	overflow-x: auto;
+	overflow-y: hidden;
+	scroll-behavior: smooth;
+	scrollbar-width: thin;
+	scrollbar-color: rgba(196, 163, 90, 0.6) transparent;
+	padding-bottom: 4px;
+	-webkit-overflow-scrolling: touch;
+}
+
+.archworld-project-gallery-thumbs::-webkit-scrollbar {
+	height: 6px;
+}
+
+.archworld-project-gallery-thumbs::-webkit-scrollbar-track {
+	background: transparent;
+}
+
+.archworld-project-gallery-thumbs::-webkit-scrollbar-thumb {
+	background: rgba(196, 163, 90, 0.6);
+	border-radius: 999px;
+}
+
+.archworld-project-gallery-thumb {
+	flex: 0 0 calc((100% - 36px) / 4);
+	max-width: calc((100% - 36px) / 4);
+	aspect-ratio: 4 / 3;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	background: #e5e7eb;
+	border-radius: 10px;
+	overflow: hidden;
+	cursor: pointer;
+	position: relative;
+	opacity: 0.7;
+	transition: opacity 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+	box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+}
+
+.archworld-project-gallery-thumb::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	border-radius: 10px;
+	box-shadow: 0 0 0 0 rgba(196, 163, 90, 0);
+	pointer-events: none;
+	transition: box-shadow 0.25s ease;
+}
+
+.archworld-project-gallery-thumb img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.archworld-project-gallery-thumb:hover {
+	opacity: 0.92;
+	transform: translateY(-2px);
+}
+
+.archworld-project-gallery-thumb.is-active {
+	opacity: 1;
+}
+
+.archworld-project-gallery-thumb.is-active::after {
+	box-shadow: 0 0 0 3px #c4a35a;
+}
+
+.archworld-project-gallery-thumb:focus-visible {
+	outline: 2px solid #c4a35a;
+	outline-offset: 2px;
+}
+
+.archworld-project-gallery-main {
+	position: relative;
+	width: 100%;
+	border-radius: 14px;
+	overflow: hidden;
+	background: #f3f4f6;
+	aspect-ratio: 16 / 10;
+	box-shadow: 0 8px 28px rgba(15, 23, 42, 0.12);
+}
+
+.archworld-project-gallery-stage {
+	position: absolute;
+	inset: 0;
+}
+
+.archworld-project-gallery-slide {
+	position: absolute;
+	inset: 0;
+	display: block;
+	opacity: 0;
+	visibility: hidden;
+	transition: opacity 0.45s ease, visibility 0s linear 0.45s;
+	cursor: zoom-in;
+	text-decoration: none;
+}
+
+.archworld-project-gallery-slide.is-active {
+	opacity: 1;
+	visibility: visible;
+	transition: opacity 0.45s ease, visibility 0s linear 0s;
+	z-index: 1;
+}
+
+.archworld-project-gallery-slide img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.archworld-project-gallery-nav {
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	width: 46px;
+	height: 46px;
+	border: 0;
+	border-radius: 50%;
+	background: rgba(255, 255, 255, 0.92);
+	color: #1f2a44;
+	cursor: pointer;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	z-index: 5;
+	box-shadow: 0 6px 18px rgba(15, 23, 42, 0.22);
+	transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+	padding: 0;
+}
+
+.archworld-project-gallery-nav:hover {
+	background: #c4a35a;
+	color: #fff;
+	transform: translateY(-50%) scale(1.06);
+}
+
+.archworld-project-gallery-nav:focus-visible {
+	outline: 2px solid #c4a35a;
+	outline-offset: 2px;
+}
+
+.archworld-project-gallery-nav svg {
+	width: 22px;
+	height: 22px;
+	display: block;
+}
+
+.archworld-project-gallery-prev {
+	inset-inline-start: 14px;
+}
+
+.archworld-project-gallery-next {
+	inset-inline-end: 14px;
+}
+
+/* Flip chevron icon direction for RTL so it visually matches navigation. */
+[dir="rtl"] .archworld-project-gallery-nav svg,
+body.rtl .archworld-project-gallery-nav svg {
+	transform: scaleX(-1);
+}
+
+/* Video grid */
+
+.archworld-project-video-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 22px;
+}
+
+.archworld-project-video-item {
+	position: relative;
+	border-radius: 14px;
+	overflow: hidden;
+	background: #0f172a;
+	aspect-ratio: 16 / 9;
+	box-shadow: 0 6px 22px rgba(15, 23, 42, 0.18);
+}
+
+.archworld-project-video-item video,
+.archworld-project-video-item .archworld-project-video-embed,
+.archworld-project-video-item iframe {
+	display: block;
+	width: 100%;
+	height: 100%;
+	border: 0;
+}
+
+.archworld-project-video-item .archworld-project-video-embed {
+	position: relative;
+}
+
+.archworld-project-video-item .archworld-project-video-embed iframe,
+.archworld-project-video-item .archworld-project-video-embed embed,
+.archworld-project-video-item .archworld-project-video-embed object {
+	position: absolute;
+	inset: 0;
+	width: 100% !important;
+	height: 100% !important;
+}
+
+.archworld-project-video-fallback {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	height: 100%;
+	padding: 16px;
+	color: #fff;
+	text-align: center;
+	background: linear-gradient(135deg, #1f2a44 0%, #0f172a 100%);
+}
+
+.archworld-project-video-fallback a {
+	color: #c4a35a;
+	text-decoration: underline;
+	overflow-wrap: anywhere;
+}
+
+@media (max-width: 1023px) {
+	.archworld-project-gallery-thumb {
+		flex: 0 0 calc((100% - 24px) / 3);
+		max-width: calc((100% - 24px) / 3);
+	}
+
+	.archworld-project-gallery-main {
+		aspect-ratio: 4 / 3;
+	}
+}
+
+@media (max-width: 600px) {
+	.archworld-project-galleries {
+		gap: 48px;
+	}
+
+	.archworld-project-gallery-thumb {
+		flex: 0 0 calc((100% - 16px) / 3);
+		max-width: calc((100% - 16px) / 3);
+	}
+
+	.archworld-project-gallery-thumbs {
+		gap: 8px;
+	}
+
+	.archworld-project-gallery-nav {
+		width: 38px;
+		height: 38px;
+	}
+
+	.archworld-project-gallery-nav svg {
+		width: 18px;
+		height: 18px;
+	}
+
+	.archworld-project-gallery-prev {
+		inset-inline-start: 8px;
+	}
+
+	.archworld-project-gallery-next {
+		inset-inline-end: 8px;
+	}
+
+	.archworld-project-video-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* ===========================
+   Lightbox
+=========================== */
+
+body.archworld-lightbox-locked {
+	overflow: hidden;
+}
+
+.archworld-lightbox {
+	position: fixed;
+	inset: 0;
+	background: rgba(8, 14, 30, 0.92);
+	z-index: 99999;
+	display: none;
+	align-items: center;
+	justify-content: center;
+	padding: 40px 20px;
+}
+
+.archworld-lightbox.is-open {
+	display: flex;
+}
+
+.archworld-lightbox-stage {
+	position: relative;
+	max-width: 100%;
+	max-height: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.archworld-lightbox-image {
+	max-width: min(1100px, 92vw);
+	max-height: 82vh;
+	width: auto;
+	height: auto;
+	display: block;
+	border-radius: 8px;
+	box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55);
+	background: #0f172a;
+}
+
+.archworld-lightbox-counter {
+	position: absolute;
+	left: 50%;
+	bottom: -34px;
+	transform: translateX(-50%);
+	color: rgba(255, 255, 255, 0.85);
+	font-size: 14px;
+	letter-spacing: 0.04em;
+	direction: ltr;
+	unicode-bidi: isolate;
+}
+
+.archworld-lightbox-close,
+.archworld-lightbox-prev,
+.archworld-lightbox-next {
+	position: absolute;
+	border: 0;
+	background: rgba(15, 23, 42, 0.65);
+	color: #fff;
+	cursor: pointer;
+	transition: background 0.2s ease, transform 0.2s ease;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.archworld-lightbox-close {
+	top: 18px;
+	right: 18px;
+	width: 44px;
+	height: 44px;
+	border-radius: 50%;
+	font-size: 26px;
+	line-height: 1;
+}
+
+.archworld-lightbox-prev,
+.archworld-lightbox-next {
+	top: 50%;
+	transform: translateY(-50%);
+	width: 50px;
+	height: 50px;
+	border-radius: 50%;
+	font-size: 20px;
+}
+
+.archworld-lightbox-prev {
+	inset-inline-start: 18px;
+}
+
+.archworld-lightbox-next {
+	inset-inline-end: 18px;
+}
+
+.archworld-lightbox-close:hover,
+.archworld-lightbox-prev:hover,
+.archworld-lightbox-next:hover {
+	background: #c4a35a;
+}
+
+.archworld-lightbox-prev:hover,
+.archworld-lightbox-next:hover {
+	transform: translateY(-50%) scale(1.05);
+}
+
+@media (max-width: 600px) {
+
+	.archworld-lightbox-prev,
+	.archworld-lightbox-next {
+		width: 40px;
+		height: 40px;
+	}
+
+	.archworld-lightbox-prev {
+		inset-inline-start: 8px;
+	}
+
+	.archworld-lightbox-next {
+		inset-inline-end: 8px;
+	}
+
+	.archworld-lightbox-close {
+		top: 10px;
+		right: 10px;
+		width: 36px;
+		height: 36px;
+	}
+}
+
+/* ===========================
+   Services Widgets
+=========================== */
+
+.archworld-services {
+	--aw-navy: #1f2a44;
+	--aw-navy-deep: #152033;
+	--aw-gold: #c4a35a;
+	--aw-gold-soft: #f3ead8;
+	--aw-muted: #5f6b7c;
+	--aw-border: #e6e9ef;
+	--aw-radius: 14px;
+	--aw-shadow: 0 14px 40px rgba(21, 32, 51, 0.08);
+	position: relative;
+	padding: 8px 0 24px;
+	color: var(--aw-navy);
+}
+
+.archworld-services-head {
+	text-align: center;
+	max-width: 760px;
+	margin: 0 auto 36px;
+}
+
+.archworld-services-eyebrow {
+	margin: 0 0 10px;
+	font-size: 15px;
+	font-weight: 600;
+	color: var(--aw-gold);
+	letter-spacing: 0.02em;
+}
+
+.archworld-services-title {
+	margin: 0 0 12px;
+	font-size: clamp(28px, 3vw, 38px);
+	line-height: 1.25;
+	font-weight: 700;
+	color: var(--aw-navy);
+}
+
+.archworld-services-description {
+	margin: 0 auto;
+	max-width: 640px;
+	font-size: 16px;
+	line-height: 1.8;
+	color: var(--aw-muted);
+}
+
+.archworld-services-head-line {
+	display: block;
+	width: 72px;
+	height: 3px;
+	margin: 18px auto 0;
+	border-radius: 999px;
+	background: linear-gradient(90deg, transparent, var(--aw-gold), transparent);
+}
+
+/* Home cards */
+.archworld-services-home-grid {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 22px;
+}
+
+.archworld-services-home-card {
+	animation: archworldServicesFadeUp 0.55s ease both;
+	animation-delay: var(--aw-card-delay, 0ms);
+}
+
+@keyframes archworldServicesFadeUp {
+	from {
+		opacity: 0;
+		transform: translateY(16px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+.archworld-services-home-card-link {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+	min-height: 280px;
+	padding: 28px 22px 22px;
+	border: 1px solid var(--aw-border);
+	border-radius: var(--aw-radius);
+	background: #fff;
+	box-shadow: var(--aw-shadow);
+	text-decoration: none;
+	color: inherit;
+	overflow: hidden;
+	transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.archworld-services-home-card-link:hover,
+.archworld-services-home-card-link:focus-visible {
+	transform: translateY(-6px);
+	border-color: rgba(196, 163, 90, 0.55);
+	box-shadow: 0 20px 48px rgba(21, 32, 51, 0.12);
+}
+
+.archworld-services-home-card-accent {
+	position: absolute;
+	top: 0;
+	right: 0;
+	left: 0;
+	height: 4px;
+	background: linear-gradient(90deg, var(--aw-gold), #e0c68a);
+	transform: scaleX(0);
+	transform-origin: center;
+	transition: transform 0.25s ease;
+}
+
+.archworld-services-home-card-link:hover .archworld-services-home-card-accent,
+.archworld-services-home-card-link:focus-visible .archworld-services-home-card-accent {
+	transform: scaleX(1);
+}
+
+.archworld-services-home-card-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 70px;
+	height: 70px;
+	margin-bottom: 18px;
+	border-radius: 50%;
+	background: var(--aw-gold-soft);
+	color: var(--aw-gold);
+	font-size: 24px;
+	overflow: hidden;
+}
+
+.archworld-services-home-card-icon.archworld-services-category-visual--image {
+	background: #fff;
+	border: 1px solid var(--aw-border);
+	padding: 12px;
+}
+
+.archworld-services-home-card-title {
+	margin: 0 0 10px;
+	font-size: 20px;
+	line-height: 1.35;
+	font-weight: 700;
+}
+
+.archworld-services-home-card-text {
+	margin: 0;
+	flex: 1;
+	font-size: 14px;
+	line-height: 1.75;
+	color: var(--aw-muted);
+}
+
+.archworld-services-home-card-meta {
+	display: inline-flex;
+	margin-top: 14px;
+	padding: 6px 12px;
+	border-radius: 999px;
+	background: #f7f8fb;
+	font-size: 12px;
+	font-weight: 600;
+	color: var(--aw-navy);
+}
+
+.archworld-services-home-card-more {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	margin-top: 16px;
+	font-size: 14px;
+	font-weight: 700;
+	color: var(--aw-gold);
+}
+
+.archworld-services-home-card-more svg {
+	transition: transform 0.2s ease;
+}
+
+/* SVG chevron defaults to pointing left; flip for LTR (English). */
+[dir="ltr"] .archworld-services-home-card-more svg,
+html:not([dir="rtl"]) .archworld-services-home-card-more svg,
+body:not(.rtl) .archworld-services-home-card-more svg {
+	transform: scaleX(-1);
+}
+
+[dir="rtl"] .archworld-services-home-card-more svg,
+body.rtl .archworld-services-home-card-more svg {
+	transform: none;
+}
+
+[dir="ltr"] .archworld-services-home-card-link:hover .archworld-services-home-card-more svg,
+html:not([dir="rtl"]) .archworld-services-home-card-link:hover .archworld-services-home-card-more svg,
+body:not(.rtl) .archworld-services-home-card-link:hover .archworld-services-home-card-more svg {
+	transform: scaleX(-1) translateX(4px);
+}
+
+[dir="rtl"] .archworld-services-home-card-link:hover .archworld-services-home-card-more svg,
+body.rtl .archworld-services-home-card-link:hover .archworld-services-home-card-more svg {
+	transform: translateX(-4px);
+}
+
+.archworld-services-home-cta-wrap {
+	margin-top: 32px;
+	text-align: center;
+}
+
+.archworld-services-home-cta {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 48px;
+	padding: 0 28px;
+	border-radius: 8px;
+	background: var(--aw-gold);
+	color: #fff !important;
+	font-size: 15px;
+	font-weight: 700;
+	text-decoration: none;
+	transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.archworld-services-home-cta:hover,
+.archworld-services-home-cta:focus-visible {
+	background: #b6934f;
+	transform: translateY(-2px);
+}
+
+/* Services page tabs */
+.archworld-services-tabs {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	justify-content: center;
+	margin-bottom: 28px;
+}
+
+.archworld-services-tab {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	padding: 12px 18px;
+	border: 1px solid var(--aw-border);
+	border-radius: 999px;
+	background: #fff;
+	color: var(--aw-navy);
+	font-size: 14px;
+	font-weight: 600;
+	cursor: pointer;
+	transition: all 0.2s ease;
+}
+
+.archworld-services-tab-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 40px;
+	height: 40px;
+	border-radius: 50%;
+	background: #f4f6fa;
+	color: var(--aw-gold);
+	font-size: 14px;
+	overflow: hidden;
+	flex-shrink: 0;
+}
+
+.archworld-services-tab-icon.archworld-services-category-visual--image {
+	background: #fff;
+	border: 1px solid var(--aw-border);
+	padding: 2px;
+}
+
+.archworld-services-tab.is-active,
+.archworld-services-tab:hover,
+.archworld-services-tab:focus-visible {
+	border-color: var(--aw-gold);
+	background: var(--aw-navy);
+	color: #fff;
+}
+
+.archworld-services-tab.is-active .archworld-services-tab-icon,
+.archworld-services-tab:hover .archworld-services-tab-icon,
+.archworld-services-tab:focus-visible .archworld-services-tab-icon {
+	background: rgba(255, 255, 255, 0.12);
+	color: #fff;
+}
+
+.archworld-services-panels {
+	position: relative;
+}
+
+.archworld-services-panel {
+	border: 1px solid var(--aw-border);
+	border-radius: calc(var(--aw-radius) + 2px);
+	background: #fff;
+	box-shadow: var(--aw-shadow);
+	padding: 28px;
+}
+
+.archworld-services-panel[hidden] {
+	display: none !important;
+}
+
+.archworld-services-panel-head {
+	display: flex;
+	align-items: flex-start;
+	gap: 18px;
+	margin-bottom: 24px;
+	padding-bottom: 20px;
+	border-bottom: 1px solid var(--aw-border);
+}
+
+.archworld-services-panel-icon {
+	flex: 0 0 auto;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 75px;
+	height: 75px;
+	border-radius: 16px;
+	background: linear-gradient(145deg, var(--aw-navy-deep), var(--aw-navy));
+	color: var(--aw-gold);
+	font-size: 26px;
+	overflow: hidden;
+}
+
+.archworld-services-panel-icon.archworld-services-category-visual--image {
+	background: #fff;
+	border: 1px solid var(--aw-border);
+	padding: 12px;
+}
+
+.archworld-services-category-img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+.archworld-services-category-img--tab {
+	object-fit: contain;
+	padding: 2px;
+}
+
+.archworld-services-panel-title {
+	margin: 0 0 8px;
+	font-size: clamp(22px, 2.5vw, 28px);
+	line-height: 1.3;
+}
+
+.archworld-services-panel-text {
+	margin: 0;
+	font-size: 15px;
+	line-height: 1.8;
+	color: var(--aw-muted);
+}
+
+.archworld-services-items {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 16px;
+}
+
+.archworld-services-item {
+	display: flex;
+	gap: 12px;
+	padding: 16px;
+	border: 1px solid var(--aw-border);
+	border-radius: 12px;
+	background: #fafbfd;
+	transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.archworld-services-item:hover {
+	border-color: rgba(196, 163, 90, 0.45);
+	box-shadow: 0 8px 24px rgba(21, 32, 51, 0.06);
+}
+
+.archworld-services-item-bullet {
+	flex: 0 0 auto;
+	width: 10px;
+	height: 10px;
+	margin-top: 7px;
+	border-radius: 50%;
+	background: var(--aw-gold);
+}
+
+.archworld-services-item-title {
+	margin: 0 0 6px;
+	font-size: 16px;
+	line-height: 1.4;
+}
+
+.archworld-services-item-text {
+	margin: 0;
+	font-size: 14px;
+	line-height: 1.7;
+	color: var(--aw-muted);
+}
+
+/* Kitchen / media gallery */
+.archworld-services-media {
+	margin-top: 28px;
+	padding-top: 24px;
+	border-top: 1px solid var(--aw-border);
+}
+
+.archworld-services-media-grid {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 12px;
+	line-height: 0;
+}
+
+.archworld-services-media-tile {
+	position: relative;
+	display: block;
+	width: 100%;
+	aspect-ratio: 18 / 10;
+	border-radius: 12px;
+	overflow: hidden;
+	background: #e8ecf2;
+	line-height: 0;
+}
+
+.archworld-services-media-tile--image {
+	text-decoration: none;
+	color: inherit;
+}
+
+.archworld-services-media-tile img,
+.archworld-services-media-tile video {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	max-height: 100%;
+	object-fit: cover;
+	display: block;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	vertical-align: top;
+}
+
+.archworld-services-media-tile--video {
+	background: linear-gradient(145deg, #1a2438, #2a3a55);
+}
+
+.archworld-services-media-tile--video video {
+	pointer-events: none;
+}
+
+.archworld-services-media-tile--video.is-playing video {
+	pointer-events: auto;
+}
+
+.archworld-services-media-tile--image img {
+	transition: transform 0.3s ease;
+}
+
+.archworld-services-media-tile--image:hover img {
+	transform: scale(1.05);
+}
+
+.archworld-services-media-badge {
+	position: absolute;
+	inset: auto 10px 10px auto;
+	z-index: 2;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 34px;
+	height: 34px;
+	border-radius: 50%;
+	background: rgba(21, 32, 51, 0.78);
+	color: #fff;
+	pointer-events: none;
+}
+
+.archworld-services-media-play-btn {
+	position: absolute;
+	inset: 0;
+	z-index: 3;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	background: rgba(21, 32, 51, 0.38);
+	cursor: pointer;
+	transition: background 0.2s ease;
+}
+
+.archworld-services-media-play-btn:hover,
+.archworld-services-media-play-btn:focus-visible {
+	background: rgba(21, 32, 51, 0.52);
+}
+
+.archworld-services-media-play-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 58px;
+	height: 58px;
+	border-radius: 50%;
+	background: var(--aw-gold);
+	color: #fff;
+	box-shadow: 0 8px 24px rgba(21, 32, 51, 0.28);
+}
+
+.archworld-services-media-tile--video.is-playing .archworld-services-media-play-btn {
+	display: none;
+}
+
+.archworld-services-media-embed-slot,
+.archworld-services-media-embed {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+}
+
+.archworld-services-media-embed-slot:not([hidden]),
+.archworld-services-media-embed {
+	display: block;
+}
+
+.archworld-services-media-embed-slot iframe,
+.archworld-services-media-embed iframe {
+	width: 100%;
+	height: 100%;
+	border: 0;
+}
+
+.archworld-services-media-fallback {
+	position: absolute;
+	inset: 0;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+	padding: 16px;
+	background: linear-gradient(145deg, var(--aw-navy-deep), var(--aw-navy));
+	color: #fff;
+	text-decoration: none;
+}
+
+.archworld-services-media-fallback-text {
+	font-size: 14px;
+	font-weight: 600;
+}
+
+@media (max-width: 1199px) {
+	.archworld-services-home-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.archworld-services-media-grid {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 767px) {
+	.archworld-services-home-grid,
+	.archworld-services-items,
+	.archworld-services-media-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.archworld-services-tabs {
+		justify-content: flex-start;
+		overflow-x: auto;
+		flex-wrap: nowrap;
+		padding-bottom: 6px;
+		-webkit-overflow-scrolling: touch;
+	}
+
+	.archworld-services-tab {
+		flex: 0 0 auto;
+	}
+
+	.archworld-services-panel {
+		padding: 20px 16px;
+	}
+
+	.archworld-services-panel-head {
+		flex-direction: column;
+	}
+}
